@@ -1,0 +1,16 @@
+manifest_version: '0'
+name: hologram
+integrity:
+  network_seed: null
+  properties: null
+  zomes:
+  - name: hologram_integrity
+    hash: null
+    path: hologram_integrity.wasm
+    dependencies: null
+coordinator:
+  zomes:
+  - name: hologram
+    hash: null
+    path: hologram.wasm
+    dependencies: null

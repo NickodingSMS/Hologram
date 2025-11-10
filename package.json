@@ -1,0 +1,30 @@
+{
+  "name": "Hologram-dev",
+  "private": true,
+  "workspaces": ["ui", "tests"],
+  "scripts": {
+    "start": "AGENTS=${AGENTS:-2} npm run network",
+    "network": "hc sandbox clean && npm run build:happ && npm run build:ui && npm run launch:all",
+    "build:ui": "npm run build --workspace ui",
+    "launch:all": "concurrently -k \"npm run launch:happ\" \"hc playground\"",
+    "launch:happ": "hc-spin -n ${AGENTS:-2} ./workdir/hologram.happ --ui-path ./ui/dist",
+    "test": "npm run build:zomes && hc app pack workdir && npm run test --workspace tests",
+    "package": "npm run build:happ && npm run package --workspace ui && hc web-app pack workdir",
+    "build:happ": "npm run build:zomes && hc app pack workdir",
+    "build:zomes": "cargo build --release --target wasm32-unknown-unknown"
+  },
+  "devDependencies": {
+    "@holochain/hc-spin": "^0.500.3",
+    "concurrently": "^6.5.1",
+    "get-port-cli": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "hcScaffold": {
+    "template": "react"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.9.5"
+  }
+}

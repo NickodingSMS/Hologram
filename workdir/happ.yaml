@@ -1,0 +1,9 @@
+manifest_version: "1"
+name: hologram
+roles:
+  - name: hologram
+    provisioning:
+      strategy: create
+      deferred: false
+    dna:
+      bundled: ../dnas/hologram/workdir/hologram.dna

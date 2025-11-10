@@ -1,0 +1,15 @@
+[package]
+name = "hologram"
+version = "0.0.1"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+hologram_integrity = { path = "../../integrity/hologram" }
+hdk = { workspace = true }   # for coordinator
+serde = { workspace = true }
+holochain_serialized_bytes = { workspace = true }
+wasm-bindgen = { workspace = true }
+getrandom = { workspace = true }

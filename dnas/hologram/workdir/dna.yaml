@@ -1,0 +1,10 @@
+manifest_version: "1"
+name: hologram
+integrity:
+  zomes:
+    - name: hologram
+      bundled: ../../../target/wasm32-unknown-unknown/release/hologram_integrity.wasm
+coordinator:
+  zomes:
+    - name: hologram
+      bundled: ../../../target/wasm32-unknown-unknown/release/hologram.wasm

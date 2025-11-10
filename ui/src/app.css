@@ -1,0 +1,57 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.top-bar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.add-button {
+  font-size: 22px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.status {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #888;
+}
+
+.feed {
+  width: 100%;
+  max-width: 500px;
+}
+
+.create-section {
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 16px;
+}
+
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  height: 60px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  background: #fff;
+}
+
+.camera-button {
+  font-size: 24px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
